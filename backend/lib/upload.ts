@@ -1,7 +1,7 @@
 import crypto from "node:crypto";
 import fs from "node:fs/promises";
 import path from "node:path";
-import { del, put } from "@vercel/blob";
+import { del, get, put } from "@vercel/blob";
 import { ApiError } from "./response";
 
 export const MAX_UPLOAD_SIZE_BYTES = 10 * 1024 * 1024; // 10 MB
@@ -20,6 +20,10 @@ export const ALLOWED_FILE_TYPES: Record<string, readonly string[]> = {
 
 function isVercelBlobEnabled(): boolean {
   return Boolean(process.env.BLOB_READ_WRITE_TOKEN);
+}
+
+function getBlobAccess(): "private" | "public" {
+  return process.env.BLOB_ACCESS === "public" ? "public" : "private";
 }
 
 export function isRemoteStoragePath(storagePath: string): boolean {
@@ -117,7 +121,7 @@ export async function saveUploadedFile(
 
   if (isVercelBlobEnabled()) {
     const blob = await put(`uploads/${relativePath}`, buffer, {
-      access: "public",
+      access: getBlobAccess(),
       contentType: mimeType,
       addRandomSuffix: false,
     });
@@ -147,6 +151,15 @@ export async function saveUploadedFile(
 
 export async function readStoredFileBuffer(storagePath: string): Promise<Buffer> {
   if (isRemoteStoragePath(storagePath)) {
+    if (isVercelBlobEnabled()) {
+      const result = await get(storagePath, { access: getBlobAccess() });
+      if (!result || result.statusCode !== 200 || !result.stream) {
+        throw new ApiError("File fisik tidak ditemukan di cloud storage", 404);
+      }
+      const arrayBuffer = await new Response(result.stream).arrayBuffer();
+      return Buffer.from(arrayBuffer);
+    }
+
     const response = await fetch(storagePath, { cache: "no-store" });
     if (!response.ok) {
       throw new ApiError("File fisik tidak ditemukan di cloud storage", 404);
