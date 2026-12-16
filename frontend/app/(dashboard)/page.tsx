@@ -24,7 +24,7 @@ export default function DashboardHomePage() {
   if (loading || buckets.length > 0) {
     return (
       <div className="flex min-h-[60vh] flex-col items-center justify-center text-slate-500">
-        <Loader2 className="h-6 w-6 animate-spin text-emerald-600" />
+        <Loader2 className="h-6 w-6 animate-spin text-blue-600" />
         <p className="mt-2 text-sm">Membuka bucket...</p>
       </div>
     );
@@ -32,7 +32,7 @@ export default function DashboardHomePage() {
 
   return (
     <div className="mx-auto flex min-h-[65vh] max-w-lg flex-col items-center justify-center rounded-2xl border border-dashed border-slate-300 bg-white p-8 text-center">
-      <div className="mb-4 flex h-14 w-14 items-center justify-center rounded-2xl bg-emerald-50 text-emerald-600">
+      <div className="mb-4 flex h-14 w-14 items-center justify-center rounded-2xl bg-blue-50 text-blue-600">
         <Database className="h-7 w-7" />
       </div>
       <h2 className="text-xl font-bold text-slate-900">

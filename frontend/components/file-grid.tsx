@@ -49,8 +49,8 @@ function getFileTypeMeta(extension: string) {
   if (ext === "xlsx") {
     return {
       icon: FileSpreadsheet,
-      iconBg: "bg-emerald-50 text-emerald-600",
-      badgeVariant: "emerald" as const,
+      iconBg: "bg-blue-50 text-blue-600",
+      badgeVariant: "blue" as const,
       label: "XLSX",
     };
   }
@@ -121,7 +121,7 @@ export function FileGrid({
             {folders.map((folder) => (
               <div
                 key={folder.id}
-                className="group flex items-center justify-between rounded-xl border border-slate-200 bg-white p-3.5 shadow-xs transition-all hover:border-emerald-300 hover:shadow-sm"
+                className="group flex items-center justify-between rounded-xl border border-slate-200 bg-white p-3.5 shadow-xs transition-all hover:border-blue-300 hover:shadow-sm"
               >
                 <button
                   type="button"
@@ -132,7 +132,7 @@ export function FileGrid({
                     <Folder className="h-5 w-5" />
                   </div>
                   <div className="min-w-0">
-                    <p className="truncate text-sm font-semibold text-slate-800 group-hover:text-emerald-700">
+                    <p className="truncate text-sm font-semibold text-slate-800 group-hover:text-blue-700">
                       {folder.name}
                     </p>
                     <p className="text-xs text-slate-400">
@@ -195,7 +195,7 @@ export function FileGrid({
                         </span>
                       </div>
                       {isSearchMode && (file.bucket || file.folder) && (
-                        <p className="mt-1 truncate text-[11px] text-emerald-700">
+                        <p className="mt-1 truncate text-[11px] text-blue-700">
                           Lokasi: {file.bucket ? `${file.bucket.name}/` : ""}
                           {file.folder ? file.folder.name : "root"}
                         </p>

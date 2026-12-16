@@ -78,8 +78,8 @@ export function UploadDropzone({
         className={cn(
           "flex cursor-pointer flex-col items-center justify-center rounded-xl border-2 border-dashed px-6 py-7 text-center transition-colors",
           isDragging
-            ? "border-emerald-500 bg-emerald-50/70"
-            : "border-slate-300 bg-white hover:border-emerald-400 hover:bg-emerald-50/30",
+            ? "border-blue-500 bg-blue-50/70"
+            : "border-slate-300 bg-white hover:border-blue-400 hover:bg-blue-50/30",
           disabled && "cursor-not-allowed opacity-60"
         )}
       >
@@ -92,12 +92,12 @@ export function UploadDropzone({
           className="hidden"
           disabled={disabled}
         />
-        <div className="mb-2.5 flex h-10 w-10 items-center justify-center rounded-full bg-emerald-50 text-emerald-600">
+        <div className="mb-2.5 flex h-10 w-10 items-center justify-center rounded-full bg-blue-50 text-blue-600">
           <UploadCloud className="h-5 w-5" />
         </div>
         <p className="text-sm text-slate-700">
           Seret file ke sini untuk mengunggah ke{" "}
-          <span className="font-semibold text-emerald-700">{targetLabel}</span>
+          <span className="font-semibold text-blue-700">{targetLabel}</span>
         </p>
         <p className="mt-1 text-xs text-slate-400">
           Atau klik area ini untuk memilih file (PDF, DOCX, XLSX, JPG/JPEG • Maks. 10 MB)
@@ -111,10 +111,10 @@ export function UploadDropzone({
               <div className="flex items-center justify-between gap-2">
                 <span className="flex min-w-0 items-center gap-1.5 font-medium text-slate-700">
                   {item.status === "uploading" && (
-                    <Loader2 className="h-3.5 w-3.5 shrink-0 animate-spin text-emerald-600" />
+                    <Loader2 className="h-3.5 w-3.5 shrink-0 animate-spin text-blue-600" />
                   )}
                   {item.status === "done" && (
-                    <CheckCircle2 className="h-3.5 w-3.5 shrink-0 text-emerald-600" />
+                    <CheckCircle2 className="h-3.5 w-3.5 shrink-0 text-blue-600" />
                   )}
                   {item.status === "error" && (
                     <FileWarning className="h-3.5 w-3.5 shrink-0 text-red-600" />
@@ -132,7 +132,7 @@ export function UploadDropzone({
                 <div
                   className={cn(
                     "h-full transition-all duration-200",
-                    item.status === "error" ? "bg-red-500" : "bg-emerald-500"
+                    item.status === "error" ? "bg-red-500" : "bg-blue-500"
                   )}
                   style={{ width: `${item.progress}%` }}
                 />

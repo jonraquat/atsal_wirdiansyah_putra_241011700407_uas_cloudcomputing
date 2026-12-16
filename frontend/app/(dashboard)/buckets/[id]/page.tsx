@@ -312,7 +312,7 @@ export default function BucketDetailPage() {
               {bucketDisplayName}
             </h2>
             {stats && (
-              <span className="rounded-full bg-emerald-50 px-2.5 py-0.5 text-xs font-medium text-emerald-700">
+              <span className="rounded-full bg-blue-50 px-2.5 py-0.5 text-xs font-medium text-blue-700">
                 {stats.totalFiles} file • {formatBytes(stats.totalSize)}
               </span>
             )}
@@ -333,7 +333,7 @@ export default function BucketDetailPage() {
                 setCurrentFolderId(null);
                 setSearchQuery("");
               }}
-              className="inline-flex items-center gap-1 rounded px-1.5 py-0.5 font-medium hover:bg-slate-100 hover:text-emerald-700"
+              className="inline-flex items-center gap-1 rounded px-1.5 py-0.5 font-medium hover:bg-slate-100 hover:text-blue-700"
             >
               <Home className="h-3.5 w-3.5" />
               <span>{bucketDisplayName}</span>
@@ -347,7 +347,7 @@ export default function BucketDetailPage() {
                     setCurrentFolderId(crumb.id);
                     setSearchQuery("");
                   }}
-                  className="rounded px-1.5 py-0.5 font-medium hover:bg-slate-100 hover:text-emerald-700"
+                  className="rounded px-1.5 py-0.5 font-medium hover:bg-slate-100 hover:text-blue-700"
                 >
                   {crumb.name}
                 </button>
@@ -428,7 +428,7 @@ export default function BucketDetailPage() {
       />
 
       {searchQuery.trim() && (
-        <div className="flex items-center justify-between rounded-lg border border-emerald-200 bg-emerald-50/70 px-4 py-2.5 text-xs text-emerald-900">
+        <div className="flex items-center justify-between rounded-lg border border-blue-200 bg-blue-50/70 px-4 py-2.5 text-xs text-blue-900">
           <span>
             Menampilkan hasil pencarian{" "}
             <strong className="font-semibold">&ldquo;{searchQuery}&rdquo;</strong>{" "}
@@ -437,7 +437,7 @@ export default function BucketDetailPage() {
           <button
             type="button"
             onClick={() => setSearchQuery("")}
-            className="font-semibold text-emerald-700 hover:underline"
+            className="font-semibold text-blue-700 hover:underline"
           >
             Reset pencarian
           </button>

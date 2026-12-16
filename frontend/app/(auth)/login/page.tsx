@@ -62,16 +62,16 @@ export default function LoginPage() {
   };
 
   return (
-    <main className="flex min-h-screen items-center justify-center bg-gradient-to-br from-emerald-50 via-white to-teal-50 px-4 py-10">
+    <main className="flex min-h-screen items-center justify-center bg-gradient-to-br from-blue-50 via-white to-sky-50 px-4 py-10">
       <div className="w-full max-w-md space-y-6">
         <div className="text-center">
-          <div className="mx-auto mb-3 flex h-12 w-12 items-center justify-center rounded-2xl bg-emerald-600 text-white shadow-md shadow-emerald-600/20">
+          <div className="mx-auto mb-3 flex h-12 w-12 items-center justify-center rounded-2xl bg-blue-600 text-white shadow-md shadow-blue-600/20">
             <Cloud className="h-6 w-6" />
           </div>
           <h1 className="text-2xl font-bold tracking-tight text-slate-900">
             Kampus Cloud Storage
           </h1>
-          <p className="mt-1 text-xs font-medium text-emerald-700">
+          <p className="mt-1 text-xs font-medium text-blue-700">
             Atsal Wirdiansyah Putra_241011700407_UAS_Cloud Computing
           </p>
         </div>
@@ -161,7 +161,7 @@ export default function LoginPage() {
               Belum punya akun?{" "}
               <Link
                 href="/register"
-                className="font-semibold text-emerald-600 hover:text-emerald-700 hover:underline"
+                className="font-semibold text-blue-600 hover:text-blue-700 hover:underline"
               >
                 Daftar sekarang
               </Link>

@@ -71,7 +71,7 @@ export default function DashboardLayout({
   if (!hydrated || !authChecked) {
     return (
       <div className="flex min-h-screen flex-col items-center justify-center bg-slate-50 text-slate-600">
-        <Loader2 className="h-7 w-7 animate-spin text-emerald-600" />
+        <Loader2 className="h-7 w-7 animate-spin text-blue-600" />
         <p className="mt-3 text-sm font-medium">Memuat Kampus Cloud Storage...</p>
       </div>
     );
@@ -99,13 +99,13 @@ export default function DashboardLayout({
               <Menu className="h-4 w-4" />
             </button>
             <div className="flex items-center gap-2">
-              <Cloud className="h-5 w-5 text-emerald-600" />
+              <Cloud className="h-5 w-5 text-blue-600" />
               <span className="text-sm font-bold text-slate-900">
                 Bucket Storage
               </span>
             </div>
           </div>
-          <span className="text-[11px] font-medium text-emerald-700">
+          <span className="text-[11px] font-medium text-blue-700">
             Kampus Cloud
           </span>
         </header>

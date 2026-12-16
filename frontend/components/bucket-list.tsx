@@ -51,7 +51,7 @@ export function BucketList({
             className={cn(
               "group flex items-center justify-between rounded-lg border px-3 py-2 text-sm transition-colors",
               isActive
-                ? "border-emerald-200 bg-emerald-50 font-semibold text-emerald-900"
+                ? "border-blue-200 bg-blue-50 font-semibold text-blue-900"
                 : "border-transparent text-slate-700 hover:bg-slate-100 hover:text-slate-900"
             )}
           >
@@ -60,7 +60,7 @@ export function BucketList({
                 className={cn(
                   "h-4 w-4 shrink-0",
                   isActive
-                    ? "text-emerald-600"
+                    ? "text-blue-600"
                     : "text-slate-400 group-hover:text-slate-600"
                 )}
               />
@@ -70,7 +70,7 @@ export function BucketList({
               className={cn(
                 "ml-2 shrink-0 rounded-full px-2 py-0.5 text-xs font-medium tabular-nums",
                 isActive
-                  ? "bg-emerald-100 text-emerald-800"
+                  ? "bg-blue-100 text-blue-800"
                   : "bg-slate-100 text-slate-600"
               )}
             >

@@ -47,14 +47,14 @@ export function Sidebar({
       <div className="border-b border-slate-200 p-4">
         <div className="flex items-center justify-between gap-2">
           <div className="flex items-center gap-2.5">
-            <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-emerald-600 text-white shadow-sm">
+            <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-blue-600 text-white shadow-sm">
               <Cloud className="h-5 w-5" />
             </div>
             <div>
               <h1 className="text-base font-bold leading-tight text-slate-900">
                 Bucket Storage
               </h1>
-              <p className="text-[11px] font-medium text-emerald-700">
+              <p className="text-[11px] font-medium text-blue-700">
                 Kampus Cloud Storage
               </p>
             </div>
